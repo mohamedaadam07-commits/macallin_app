@@ -26,6 +26,7 @@ In Somaliland, finding a reliable tutor mostly happens through word of mouth. Th
 - Teacher profiles with subjects such as Quran studies, mathematics, English and computer science
 - Booking requests that teachers can accept or decline
 - Chat that unlocks only after a booking is accepted
+- Bilingual interface (Somali and English)
 
 ## Status
 
@@ -38,7 +39,7 @@ Macallin is under active development for a hackathon.
 ## Built with
 
 - Flutter and Dart
-- Firebase (authentication and database)
+- Supabase (authentication and database)
 - VS Code
 
 ## How it was built
@@ -47,14 +48,24 @@ I used Claude as a coding assistant while building Macallin. The idea, the produ
 
 ## Run it locally
 
+You need [Flutter](https://docs.flutter.dev/get-started/install) installed and your own Supabase project.
+
 ```bash
 git clone https://github.com/mohamedaadam07-commits/macallin_app.git
 cd macallin_app
 flutter pub get
+```
+
+1. Create a free project at [supabase.com](https://supabase.com).
+2. Copy your **Project URL** and **anon public key** from Project Settings > API.
+3. Put them in the place where `Supabase.initialize` is called (`lib/main.dart`).
+4. Run the app:
+
+```bash
 flutter run
 ```
 
-You will need your own Firebase project and configuration file to run the app.
+Never commit your `service_role` key. Only the anon key belongs in the app.
 
 ## Author
 
